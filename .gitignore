@@ -1,0 +1,16 @@
+# Rust build artifacts
+/target
+**/*.rs.bk
+
+# Cargo lock is kept for binaries (uncomment to ignore)
+# Cargo.lock
+
+# Stray test / scratch output
+output.svg
+test_main.txt
+test_output.txt
+*.tmp
+
+# Editor / OS
+.DS_Store
+Thumbs.db
